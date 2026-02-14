@@ -268,7 +268,15 @@ VITE_API_URL=http://localhost:5000/api
 
 ## 📱 Screenshots
 
-(Add screenshots of your application here)
+<img width="1909" height="922" alt="image" src="https://github.com/user-attachments/assets/e62a4b10-974a-4004-b807-8fd03ff945f7" />
+<img width="1284" height="870" alt="image" src="https://github.com/user-attachments/assets/22cee42b-1211-438a-8e75-38892eeb11c1" />
+<img width="1251" height="915" alt="image" src="https://github.com/user-attachments/assets/e64ad559-fce4-4e78-8539-4714a39c7f8e" />
+<img width="1293" height="918" alt="image" src="https://github.com/user-attachments/assets/187ccae1-ec58-4dcb-a18e-76a5bedc2ca2" />
+<img width="1305" height="921" alt="image" src="https://github.com/user-attachments/assets/8eb5c729-9a79-4e24-a711-9f83d5eb32e0" />
+
+
+
+
 
 ## 🤝 Contributing
 
